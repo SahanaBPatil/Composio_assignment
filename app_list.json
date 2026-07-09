@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "name": "Salesforce",
+    "hint": "https://developer.salesforce.com/docs",
+    "category_hint": "CRM & Sales"
+  },
+  {
+    "id": 2,
+    "name": "HubSpot",
+    "hint": "https://developers.hubspot.com/docs",
+    "category_hint": "CRM & Sales"
+  },
+  {
+    "id": 3,
+    "name": "Pipedrive",
+    "hint": "https://developers.pipedrive.com/docs/api/v1",
+    "category_hint": "CRM & Sales"
+  },
+  {
+    "id": 4,
+    "name": "Attio",
+    "hint": "https://docs.attio.com/mcp/overview",
+    "category_hint": "CRM & Sales"
+  },
+  {
+    "id": 5,
+    "name": "Twenty",
+    "hint": "https://twenty.com/developers",
+    "category_hint": "CRM & Sales"
+  },
+  {
+    "id": 6,
+    "name": "Podio",
+    "hint": "https://developers.podio.com",
+    "category_hint": "CRM & Sales"
+  },
+  {
+    "id": 7,
+    "name": "Zoho CRM",
+    "hint": "https://www.zoho.com/crm/developer/docs/api/v6/",
+    "category_hint": "CRM & Sales"
+  },
+  {
+    "id": 8,
+    "name": "Close",
+    "hint": "https://developer.close.com",
+    "category_hint": "CRM & Sales"
+  },
+  {
+    "id": 9,
+    "name": "Copper",
+    "hint": "https://developer.copper.com",
+    "category_hint": "CRM & Sales"
+  },
+  {
+    "id": 10,
+    "name": "DealCloud",
+    "hint": "https://api.docs.dealcloud.com",
+    "category_hint": "CRM & Sales"
+  },
+  {
+    "id": 11,
+    "name": "Zendesk",
+    "hint": "https://developer.zendesk.com/api-reference",
+    "category_hint": "Support & Helpdesk"
+  },
+  {
+    "id": 12,
+    "name": "Intercom",
+    "hint": "https://developers.intercom.com",
+    "category_hint": "Support & Helpdesk"
+  },
+  {
+    "id": 13,
+    "name": "Freshdesk",
+    "hint": "https://developers.freshdesk.com/api",
+    "category_hint": "Support & Helpdesk"
+  },
+  {
+    "id": 14,
+    "name": "Front",
+    "hint": "https://dev.frontapp.com",
+    "category_hint": "Support & Helpdesk"
+  },
+  {
+    "id": 15,
+    "name": "Pylon",
+    "hint": "https://docs.usepylon.com",
+    "category_hint": "Support & Helpdesk"
+  },
+  {
+    "id": 16,
+    "name": "LiveAgent",
+    "hint": "https://developers.liveagent.com",
+    "category_hint": "Support & Helpdesk"
+  },
+  {
+    "id": 17,
+    "name": "Plain",
+    "hint": "https://www.plain.com/docs",
+    "category_hint": "Support & Helpdesk"
+  },
+  {
+    "id": 18,
+    "name": "Help Scout",
+    "hint": "https://developer.helpscout.com",
+    "category_hint": "Support & Helpdesk"
+  },
+  {
+    "id": 19,
+    "name": "Gorgias",
+    "hint": "https://developers.gorgias.com",
+    "category_hint": "Support & Helpdesk"
+  },
+  {
+    "id": 20,
+    "name": "Gladly",
+    "hint": "https://developer.gladly.com",
+    "category_hint": "Support & Helpdesk"
+  },
+  {
+    "id": 21,
+    "name": "Slack",
+    "hint": "https://api.slack.com",
+    "category_hint": "Communications & Messaging"
+  },
+  {
+    "id": 22,
+    "name": "Twilio",
+    "hint": "https://www.twilio.com/docs",
+    "category_hint": "Communications & Messaging"
+  },
+  {
+    "id": 23,
+    "name": "Zoho Cliq",
+    "hint": "https://www.zoho.com/cliq/help/platform/api-request-response-format.html",
+    "category_hint": "Communications & Messaging"
+  },
+  {
+    "id": 24,
+    "name": "Lark (Larksuite)",
+    "hint": "https://open.larksuite.com/document",
+    "category_hint": "Communications & Messaging"
+  },
+  {
+    "id": 25,
+    "name": "Pumble",
+    "hint": "https://pumble.com/help",
+    "category_hint": "Communications & Messaging"
+  },
+  {
+    "id": 26,
+    "name": "Discord",
+    "hint": "https://discord.com/developers/docs",
+    "category_hint": "Communications & Messaging"
+  },
+  {
+    "id": 27,
+    "name": "Telegram",
+    "hint": "https://core.telegram.org/bots/api",
+    "category_hint": "Communications & Messaging"
+  },
+  {
+    "id": 28,
+    "name": "WhatsApp Business",
+    "hint": "https://developers.facebook.com/docs/whatsapp",
+    "category_hint": "Communications & Messaging"
+  },
+  {
+    "id": 29,
+    "name": "Aircall",
+    "hint": "https://developer.aircall.io",
+    "category_hint": "Communications & Messaging"
+  },
+  {
+    "id": 30,
+    "name": "Vonage",
+    "hint": "https://developer.vonage.com",
+    "category_hint": "Communications & Messaging"
+  },
+  {
+    "id": 31,
+    "name": "Google Ads",
+    "hint": "https://developers.google.com/google-ads/api/docs/start",
+    "category_hint": "Marketing, Ads & Social"
+  },
+  {
+    "id": 32,
+    "name": "Meta Ads",
+    "hint": "https://developers.facebook.com/docs/marketing-apis",
+    "category_hint": "Marketing, Ads & Social"
+  },
+  {
+    "id": 33,
+    "name": "LinkedIn Ads",
+    "hint": "https://learn.microsoft.com/linkedin/marketing",
+    "category_hint": "Marketing, Ads & Social"
+  },
+  {
+    "id": 34,
+    "name": "GoHighLevel",
+    "hint": "https://highlevel.stoplight.io",
+    "category_hint": "Marketing, Ads & Social"
+  },
+  {
+    "id": 35,
+    "name": "Mailchimp",
+    "hint": "https://mailchimp.com/developer",
+    "category_hint": "Marketing, Ads & Social"
+  },
+  {
+    "id": 36,
+    "name": "Klaviyo",
+    "hint": "https://developers.klaviyo.com",
+    "category_hint": "Marketing, Ads & Social"
+  },
+  {
+    "id": 37,
+    "name": "systeme.io",
+    "hint": "https://systeme.io/api-documentation",
+    "category_hint": "Marketing, Ads & Social"
+  },
+  {
+    "id": 38,
+    "name": "Pinterest",
+    "hint": "https://developers.pinterest.com/docs",
+    "category_hint": "Marketing, Ads & Social"
+  },
+  {
+    "id": 39,
+    "name": "Threads (Meta)",
+    "hint": "https://developers.facebook.com/docs/threads",
+    "category_hint": "Marketing, Ads & Social"
+  },
+  {
+    "id": 40,
+    "name": "SendGrid",
+    "hint": "https://docs.sendgrid.com",
+    "category_hint": "Marketing, Ads & Social"
+  },
+  {
+    "id": 41,
+    "name": "Shopify",
+    "hint": "https://shopify.dev/docs/api",
+    "category_hint": "Ecommerce"
+  },
+  {
+    "id": 42,
+    "name": "WooCommerce",
+    "hint": "https://woocommerce.com/document/woocommerce-rest-api",
+    "category_hint": "Ecommerce"
+  },
+  {
+    "id": 43,
+    "name": "BigCommerce",
+    "hint": "https://developer.bigcommerce.com/docs/rest-management",
+    "category_hint": "Ecommerce"
+  },
+  {
+    "id": 44,
+    "name": "Salesforce Commerce Cloud",
+    "hint": "https://developer.salesforce.com/docs/commerce",
+    "category_hint": "Ecommerce"
+  },
+  {
+    "id": 45,
+    "name": "Magento (Adobe Commerce)",
+    "hint": "https://developer.adobe.com/commerce/webapi",
+    "category_hint": "Ecommerce"
+  },
+  {
+    "id": 46,
+    "name": "Squarespace",
+    "hint": "https://developers.squarespace.com",
+    "category_hint": "Ecommerce"
+  },
+  {
+    "id": 47,
+    "name": "Ecwid",
+    "hint": "https://api-docs.ecwid.com",
+    "category_hint": "Ecommerce"
+  },
+  {
+    "id": 48,
+    "name": "Gumroad",
+    "hint": "https://gumroad.com/api",
+    "category_hint": "Ecommerce"
+  },
+  {
+    "id": 49,
+    "name": "Amazon Selling Partner API",
+    "hint": "https://developer-docs.amazon.com/sp-api",
+    "category_hint": "Ecommerce"
+  },
+  {
+    "id": 50,
+    "name": "fanbasis",
+    "hint": "https://apidocs.fan/",
+    "category_hint": "Ecommerce"
+  },
+  {
+    "id": 51,
+    "name": "DataForSEO",
+    "hint": "https://docs.dataforseo.com",
+    "category_hint": "Data, SEO & Scraping"
+  },
+  {
+    "id": 52,
+    "name": "SE Ranking",
+    "hint": "https://seranking.com/api.html",
+    "category_hint": "Data, SEO & Scraping"
+  },
+  {
+    "id": 53,
+    "name": "Ahrefs",
+    "hint": "https://ahrefs.com/api",
+    "category_hint": "Data, SEO & Scraping"
+  },
+  {
+    "id": 54,
+    "name": "MrScraper",
+    "hint": "https://docs.mrscraper.com",
+    "category_hint": "Data, SEO & Scraping"
+  },
+  {
+    "id": 55,
+    "name": "Apify",
+    "hint": "https://docs.apify.com/api/v2",
+    "category_hint": "Data, SEO & Scraping"
+  },
+  {
+    "id": 56,
+    "name": "Firecrawl",
+    "hint": "https://docs.firecrawl.dev",
+    "category_hint": "Data, SEO & Scraping"
+  },
+  {
+    "id": 57,
+    "name": "Bright Data",
+    "hint": "https://docs.brightdata.com",
+    "category_hint": "Data, SEO & Scraping"
+  },
+  {
+    "id": 58,
+    "name": "Sherlock",
+    "hint": "https://github.com/sherlock-project/sherlock",
+    "category_hint": "Data, SEO & Scraping"
+  },
+  {
+    "id": 59,
+    "name": "Waterfall.io",
+    "hint": "https://www.waterfall.io",
+    "category_hint": "Data, SEO & Scraping"
+  },
+  {
+    "id": 60,
+    "name": "Clay",
+    "hint": "https://clay.com",
+    "category_hint": "Data, SEO & Scraping"
+  },
+  {
+    "id": 61,
+    "name": "GitHub",
+    "hint": "https://docs.github.com/rest",
+    "category_hint": "Developer & Infra"
+  },
+  {
+    "id": 62,
+    "name": "Vercel",
+    "hint": "https://vercel.com/docs/rest-api",
+    "category_hint": "Developer & Infra"
+  },
+  {
+    "id": 63,
+    "name": "Netlify",
+    "hint": "https://docs.netlify.com/api/get-started",
+    "category_hint": "Developer & Infra"
+  },
+  {
+    "id": 64,
+    "name": "Cloudflare",
+    "hint": "https://developers.cloudflare.com/api",
+    "category_hint": "Developer & Infra"
+  },
+  {
+    "id": 65,
+    "name": "Supabase",
+    "hint": "https://supabase.com/docs",
+    "category_hint": "Developer & Infra"
+  },
+  {
+    "id": 66,
+    "name": "Neo4j",
+    "hint": "https://neo4j.com/docs/aura/api",
+    "category_hint": "Developer & Infra"
+  },
+  {
+    "id": 67,
+    "name": "Snowflake",
+    "hint": "https://docs.snowflake.com/en/developer-guide/sql-api",
+    "category_hint": "Developer & Infra"
+  },
+  {
+    "id": 68,
+    "name": "MongoDB Atlas",
+    "hint": "https://www.mongodb.com/docs/atlas/api",
+    "category_hint": "Developer & Infra"
+  },
+  {
+    "id": 69,
+    "name": "Datadog",
+    "hint": "https://docs.datadoghq.com/api",
+    "category_hint": "Developer & Infra"
+  },
+  {
+    "id": 70,
+    "name": "Sentry",
+    "hint": "https://docs.sentry.io/api",
+    "category_hint": "Developer & Infra"
+  },
+  {
+    "id": 71,
+    "name": "Notion",
+    "hint": "https://developers.notion.com",
+    "category_hint": "Productivity & PM"
+  },
+  {
+    "id": 72,
+    "name": "Airtable",
+    "hint": "https://airtable.com/developers/web/api/introduction",
+    "category_hint": "Productivity & PM"
+  },
+  {
+    "id": 73,
+    "name": "Linear",
+    "hint": "https://developers.linear.app",
+    "category_hint": "Productivity & PM"
+  },
+  {
+    "id": 74,
+    "name": "Jira",
+    "hint": "https://developer.atlassian.com/cloud/jira",
+    "category_hint": "Productivity & PM"
+  },
+  {
+    "id": 75,
+    "name": "Asana",
+    "hint": "https://developers.asana.com",
+    "category_hint": "Productivity & PM"
+  },
+  {
+    "id": 76,
+    "name": "Monday.com",
+    "hint": "https://developer.monday.com/api-reference",
+    "category_hint": "Productivity & PM"
+  },
+  {
+    "id": 77,
+    "name": "ClickUp",
+    "hint": "https://developer.clickup.com",
+    "category_hint": "Productivity & PM"
+  },
+  {
+    "id": 78,
+    "name": "Coda",
+    "hint": "https://coda.io/developers/apis/v1",
+    "category_hint": "Productivity & PM"
+  },
+  {
+    "id": 79,
+    "name": "Smartsheet",
+    "hint": "https://smartsheet.redoc.ly",
+    "category_hint": "Productivity & PM"
+  },
+  {
+    "id": 80,
+    "name": "Harvest",
+    "hint": "https://help.getharvest.com/api-v2",
+    "category_hint": "Productivity & PM"
+  },
+  {
+    "id": 81,
+    "name": "Stripe",
+    "hint": "https://stripe.com/docs/api",
+    "category_hint": "Finance & Fintech"
+  },
+  {
+    "id": 82,
+    "name": "Plaid",
+    "hint": "https://plaid.com/docs",
+    "category_hint": "Finance & Fintech"
+  },
+  {
+    "id": 83,
+    "name": "Binance",
+    "hint": "https://binance-docs.github.io/apidocs",
+    "category_hint": "Finance & Fintech"
+  },
+  {
+    "id": 84,
+    "name": "Paygent Connect",
+    "hint": "Paygent Connect",
+    "category_hint": "Finance & Fintech"
+  },
+  {
+    "id": 85,
+    "name": "iPayX",
+    "hint": "iPayX",
+    "category_hint": "Finance & Fintech"
+  },
+  {
+    "id": 86,
+    "name": "QuickBooks",
+    "hint": "https://developer.intuit.com",
+    "category_hint": "Finance & Fintech"
+  },
+  {
+    "id": 87,
+    "name": "Xero",
+    "hint": "https://developer.xero.com/documentation",
+    "category_hint": "Finance & Fintech"
+  },
+  {
+    "id": 88,
+    "name": "Brex",
+    "hint": "https://developer.brex.com",
+    "category_hint": "Finance & Fintech"
+  },
+  {
+    "id": 89,
+    "name": "Ramp",
+    "hint": "https://docs.ramp.com",
+    "category_hint": "Finance & Fintech"
+  },
+  {
+    "id": 90,
+    "name": "PitchBook",
+    "hint": "https://pitchbook.com",
+    "category_hint": "Finance & Fintech"
+  },
+  {
+    "id": 91,
+    "name": "NotebookLM",
+    "hint": "https://cloud.google.com/gemini",
+    "category_hint": "AI, Research & Media"
+  },
+  {
+    "id": 92,
+    "name": "Otter.ai",
+    "hint": "https://help.otter.ai/hc/en-us/articles/35287607569687-Otter-MCP-Server",
+    "category_hint": "AI, Research & Media"
+  },
+  {
+    "id": 93,
+    "name": "Fathom",
+    "hint": "https://fathom.video",
+    "category_hint": "AI, Research & Media"
+  },
+  {
+    "id": 94,
+    "name": "Consensus",
+    "hint": "https://docs.consensus.app/docs/mcp",
+    "category_hint": "AI, Research & Media"
+  },
+  {
+    "id": 95,
+    "name": "Reducto",
+    "hint": "https://reducto.ai",
+    "category_hint": "AI, Research & Media"
+  },
+  {
+    "id": 96,
+    "name": "Devin",
+    "hint": "https://docs.devin.ai",
+    "category_hint": "AI, Research & Media"
+  },
+  {
+    "id": 97,
+    "name": "higgsfield",
+    "hint": "https://higgsfield.ai",
+    "category_hint": "AI, Research & Media"
+  },
+  {
+    "id": 98,
+    "name": "Mermaid CLI",
+    "hint": "https://github.com/mermaid-js/mermaid-cli",
+    "category_hint": "AI, Research & Media"
+  },
+  {
+    "id": 99,
+    "name": "YouTube Transcript (transcriptapi.com)",
+    "hint": "https://transcriptapi.com",
+    "category_hint": "AI, Research & Media"
+  },
+  {
+    "id": 100,
+    "name": "Grain",
+    "hint": "https://grain.com",
+    "category_hint": "AI, Research & Media"
+  }
+]

@@ -1,0 +1,144 @@
+{
+  "total_apps": 100,
+  "buildability": {
+    "ready": 72,
+    "blocked": 11,
+    "partial": 17
+  },
+  "self_serve": {
+    "self-serve": 76,
+    "gated": 24
+  },
+  "auth_methods": {
+    "OAuth2": 59,
+    "Other": 8,
+    "API key/token": 63,
+    "Bot token": 2,
+    "Basic auth": 2,
+    "N/A (no hosted API)": 3
+  },
+  "mcp_count": 28,
+  "mcp_apps": [
+    "Salesforce",
+    "HubSpot",
+    "Attio",
+    "Zendesk",
+    "Intercom",
+    "Slack",
+    "Shopify",
+    "Apify",
+    "Firecrawl",
+    "Bright Data",
+    "GitHub",
+    "Cloudflare",
+    "Supabase",
+    "Neo4j",
+    "Snowflake",
+    "MongoDB Atlas",
+    "Datadog",
+    "Sentry",
+    "Notion",
+    "Airtable",
+    "Linear",
+    "Jira",
+    "Monday.com",
+    "ClickUp",
+    "Stripe",
+    "Otter.ai",
+    "Consensus",
+    "Devin"
+  ],
+  "category_self_serve": {
+    "CRM & Sales": {
+      "self-serve": 9,
+      "gated": 1
+    },
+    "Support & Helpdesk": {
+      "self-serve": 9,
+      "gated": 1
+    },
+    "Communications & Messaging": {
+      "self-serve": 9,
+      "gated": 1
+    },
+    "Marketing, Ads & Social": {
+      "gated": 4,
+      "self-serve": 6
+    },
+    "Ecommerce": {
+      "self-serve": 7,
+      "gated": 3
+    },
+    "Data, SEO & Scraping": {
+      "self-serve": 8,
+      "gated": 2
+    },
+    "Developer & Infra": {
+      "self-serve": 10
+    },
+    "Productivity & PM": {
+      "self-serve": 10
+    },
+    "Finance & Fintech": {
+      "self-serve": 4,
+      "gated": 6
+    },
+    "AI, Research & Media": {
+      "gated": 6,
+      "self-serve": 4
+    }
+  },
+  "category_buildability": {
+    "CRM & Sales": {
+      "ready": 9,
+      "blocked": 1
+    },
+    "Support & Helpdesk": {
+      "ready": 9,
+      "blocked": 1
+    },
+    "Communications & Messaging": {
+      "ready": 8,
+      "partial": 2
+    },
+    "Marketing, Ads & Social": {
+      "partial": 4,
+      "blocked": 1,
+      "ready": 5
+    },
+    "Ecommerce": {
+      "ready": 7,
+      "blocked": 2,
+      "partial": 1
+    },
+    "Data, SEO & Scraping": {
+      "ready": 7,
+      "partial": 2,
+      "blocked": 1
+    },
+    "Developer & Infra": {
+      "ready": 10
+    },
+    "Productivity & PM": {
+      "ready": 10
+    },
+    "Finance & Fintech": {
+      "ready": 4,
+      "partial": 3,
+      "blocked": 3
+    },
+    "AI, Research & Media": {
+      "blocked": 2,
+      "partial": 5,
+      "ready": 3
+    }
+  },
+  "blocker_themes": {
+    "Not actually a hosted API (CLI/local tool)": 3,
+    "Other": 12,
+    "App/developer review process": 6,
+    "Enterprise sales / partner gate": 4,
+    "Paid-plan gate on API access": 6,
+    "Insufficient public docs \u2014 flagged, not guessed": 2
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "methodology": "6 apps were sampled deliberately from the lowest-confidence / most unusual corners of the 100 (niche fintech, data-enrichment, and AI-research tools where pattern-matching from a name and a URL hint is least reliable), plus 2 well-known apps as a control. Each was re-researched from live docs/changelogs/support pages rather than prior knowledge, and the first-pass verdict was compared field-by-field against what the docs actually say.",
+  "sample_size": 6,
+  "total_apps": 100,
+  "cases": [
+    {
+      "app": "FanBasis",
+      "pass1_verdict": "Low-confidence guess: niche creator-payments tool, auth 'likely API key', self-serve status 'unclear', buildability 'needs verification'.",
+      "verified_finding": "Confirmed self-serve: API key generated directly in the account dashboard, documented REST API for checkout sessions/subscriptions/customers, real-time webhooks, official SDKs for Node/Python/PHP/Ruby.",
+      "result": "resolved_unknown",
+      "note": "Pass-1 correctly flagged itself as unsure rather than guessing confidently \u2014 the honest failure mode. Verification converted 'unknown' into a confirmed 'ready'."
+    },
+    {
+      "app": "Waterfall.io",
+      "pass1_verdict": "Low-confidence guess: B2B data tool, auth/buildability 'unclear, needs verification'.",
+      "verified_finding": "Confirmed self-serve API-key model (x-waterfall-api-key header), free-to-start credit pricing, multiple documented REST endpoints (Prospector, Contact/Phone Enrichment, Email Verification) with webhook support.",
+      "result": "resolved_unknown",
+      "note": "Same pattern as FanBasis \u2014 correctly flagged as low-confidence, then resolved."
+    },
+    {
+      "app": "Consensus",
+      "pass1_verdict": "Guessed 'OAuth2 requested, likely gated, no fully public API found' \u2014 and did not surface an MCP path at all.",
+      "verified_finding": "Consensus ships an official hosted MCP server (mcp.consensus.app) that works immediately on a free account via OAuth. Separately, the raw REST API is genuinely gated ('available by application only', $0.10/call).",
+      "result": "corrected_error",
+      "note": "This is the most important miss in the sample: the agent's first pass would have marked the whole app 'gated' and missed that it is actually agent-buildable today through MCP. Checking for an MCP path specifically \u2014 not just the REST API \u2014 changed the buildability verdict from blocked to ready."
+    },
+    {
+      "app": "Otter.ai",
+      "pass1_verdict": "Guessed auth as 'API key, likely Enterprise-gated' based on the prompt's own MCP hint.",
+      "verified_finding": "The official MCP server (mcp.otter.ai) authenticates via OAuth on a normal account, not an API key. The separate raw public REST API is confirmed beta + Enterprise-only, provisioned through an account manager, no public key at all.",
+      "result": "corrected_error",
+      "note": "Auth method for the practical (MCP) path was wrong in pass-1. Two genuinely different credential models exist side-by-side for this one app \u2014 a pattern worth calling out on its own."
+    },
+    {
+      "app": "Attio",
+      "pass1_verdict": "Self-serve, OAuth2/API key, ready; guessed 'probably has an MCP' from the general modern-CRM trend, unconfirmed.",
+      "verified_finding": "Confirmed: official hosted MCP, GA February 2026, OAuth-only, 37 tools across records/lists/notes/tasks.",
+      "result": "confirmed_correct",
+      "note": "Control case \u2014 a well-known, well-documented app where pattern-matching from training knowledge held up."
+    },
+    {
+      "app": "PitchBook",
+      "pass1_verdict": "Contact-sales enterprise data platform, blocked, no self-serve path.",
+      "verified_finding": "Confirmed: API access requires contacting PitchBook's Direct Data team and a standalone paid contract; a sandbox exists but only after that contract is in place.",
+      "result": "confirmed_correct",
+      "note": "Control case \u2014 confirms the agent's contact-sales pattern-matching for well-known enterprise data vendors is reliable."
+    }
+  ],
+  "accuracy_summary": {
+    "first_pass_fully_correct": 2,
+    "first_pass_unresolved_flagged_honestly": 2,
+    "first_pass_materially_wrong": 2,
+    "after_verification_correct": 6,
+    "first_pass_accuracy_pct": 33,
+    "first_pass_accuracy_pct_counting_honest_unknowns_as_acceptable": 67,
+    "post_verification_accuracy_pct": 100,
+    "caveat": "This is a small, deliberately hard sample (6 of 100), not a random sample \u2014 it was chosen to stress-test the agent on exactly the cases most likely to break it (obscure vendors, apps with two different credential paths). Accuracy on the other 94 apps, which lean toward well-known, heavily-documented platforms, is expected to be materially higher on first pass. A production version of this pipeline would run this same check-and-correct loop across a random ~20-app sample per run, not just the hard cases."
+  },
+  "flagged_for_human_follow_up": [
+    "Paygent Connect \u2014 no public developer docs found; likely needs direct outreach to confirm auth model and access path.",
+    "iPayX \u2014 insufficient public documentation to respond with confidence; flagged rather than guessed.",
+    "higgsfield \u2014 CLI-driven product, but free-tier vs paid-credit boundary is unclear from public material.",
+    "Squarespace \u2014 public commerce API exists but appears to still be maturing; scope of what's actually callable needs a hands-on check.",
+    "DealCloud \u2014 partner/client-only docs; could not independently verify auth details beyond what secondary sources describe.",
+    "Gladly \u2014 same pattern as DealCloud: enterprise sales-gated with no publicly reachable docs to confirm auth specifics."
+  ]
+}
